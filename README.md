@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" alt="RainSense: On-device rain detection from sound" width="100%"></p>
+
 # RainSense
 
 [![CI](https://github.com/akshayjg/RainSense/actions/workflows/ci.yml/badge.svg)](https://github.com/akshayjg/RainSense/actions/workflows/ci.yml)
